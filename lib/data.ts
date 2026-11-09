@@ -9,7 +9,7 @@ export const profile = {
   availability: "Open to AI & software engineering roles",
   headline: "I build machine learning pipelines and the software around them, and I like making things run faster.",
   valueProposition:
-    "Most of my work starts with a messy problem and a dataset. I look for the simplest approach that holds up, pick the right data structure before reaching for more compute, and write code the next person can read without a guide.",
+    "I'm a master's student in AI at LIU Brooklyn with an engineering background and internships in software, research and industry. I build applied ML projects end to end, like a Vision Transformer that classifies seven types of skin lesions at 90.75% accuracy and a paper recommender that made the finals of the USAII Global AI Hackathon 2026. Lately I've been studying how large models train at scale, including collective communication and RDMA networking. I'm looking for roles in AI and software engineering.",
   photo: { src: "/profile.webp", caption: "MS in AI · LIU Brooklyn" },
   email: "kartavyamandora648@gmail.com",
   github: "https://github.com/Kartavya1905",
